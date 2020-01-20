@@ -1,0 +1,1 @@
+Join Northern lights photo workshops from Jennifer King Photography Workshops and re-ignite your passion for photography. Our photo workshops are more than bringing back incredible photos. They are about taking home new photo techniques and bringing home a memorable photo adventure. https://www.jenniferkingphoto.com/icelandphoto
